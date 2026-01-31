@@ -1,0 +1,56 @@
+* {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#content {
+  background-color: gray;
+  padding: 2rem;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.testimonial-card {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  max-width: 600px;
+  background: white;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.img {
+  width: 10rem;
+  height: 10rem;
+  object-fit: cover;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.info {
+  flex: 1;
+}
+
+.desc {
+  text-align: justify;
+  margin-bottom: 1.2rem;
+  line-height: 1.5;
+}
+
+.name {
+  text-align: left;
+  margin-bottom: 0.3rem;
+  font-size: 1.4rem;
+}
+
+.job {
+  text-align: left;
+  color: #555;
+  font-size: 1rem;
+}
